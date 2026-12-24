@@ -1,0 +1,13 @@
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/README.md#cli-logfmt", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/README.md#install", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/README.md#logfmt-parsing-rules", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/README.md#notes--limits", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/README.md#why", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/examples", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/logfmt_tool", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/logfmt_tool/__init__.py", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/logfmt_tool/cli.py", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/logfmt_tool/core.py", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/logfmt_tool/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/nodepack", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/logfmt-tool/tests", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

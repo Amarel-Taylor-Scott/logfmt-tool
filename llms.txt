@@ -1,0 +1,27 @@
+# logfmt-tool
+
+> Parse, filter, select, and summarize logfmt (key=value) logs: to JSON or back. Pure stdlib. Parse, filter, select, and summarize logfmt logs, the key=value structured-log format from Heroku and Go's go-kit, and convert them to JSON or back. Pure standard library, no dependencies.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Why](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/README.md#why): Triage logs locally. Filter by level, status code, latency threshold, with real numeric comparisons (status>=500, elapsed_ms>=100), not string matching; logfmt ⇄ JSON.
+- [Install](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/README.md#install): (Or copy the logfmt_tool/ package, no dependencies.)
+- [CLI (logfmt)](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/README.md#cli-logfmt): Filter operators: =, !=, >, =, <= (numeric for the inequalities), and a bare key to test presence. filter/select emit logfmt by default; add --json or --jsonl to switch.
+- [logfmt parsing rules](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/README.md#logfmt-parsing-rules): to_logfmt() round-trips: a parsed record (without bare-flag/boolean keys) serializes back to an equivalent line, quoting only values that need it.
+- [Notes & limits](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/README.md#notes--limits): Values are parsed as strings (logfmt is untyped); numeric filters coerce on demand, so status>=500 works even though the value is stored as "500"; Bare keys become True;
+
+## Parts
+
+- [logfmt_tool/__init__.py](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/logfmt_tool/__init__.py): logfmt-tool, parse, query, and emit logfmt key=value logs (pure stdlib). File logfmt_tool/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/logfmt_tool/cli.py): logfmt-tool CLI, parse / filter / select / stats over logfmt logs. File logfmt_tool/cli.py.
+- [core.py](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/logfmt_tool/core.py): Parse, query, and emit logfmt, the key=value structured-log format. Pure stdlib. File logfmt_tool/core.py.
+- [ung_nodes.py](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/logfmt_tool/ung_nodes.py): UNG adapter registry for logfmt-tool (see nodepacker's ADAPTER_SPEC.md). File logfmt_tool/ung_nodes.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/logfmt-tool/blob/main/graph/connections.jsonl): what belongs to what
